@@ -5,4 +5,5 @@ def calculate_tax(earnings):
         return 0
     elif earnings <= 36_000:
         return 0.2 * earnings
-    return 0
+    else:
+        return 0.4 * earnings
